@@ -1,0 +1,314 @@
+D:\OPPO RENO 6 5G\DCIM\Camera>git remote add origin https://github.com/Arjun9253/camera-pics-from-oppo-reno-6.git
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git branch -M main
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git push -u origin main
+Enumerating objects: 3185, done.
+Counting objects: 100% (3185/3185), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3185/3185), done.
+error: RPC failed; HTTP 500 curl 22 The requested URL returned error: 500
+send-pack: unexpected disconnect while reading sideband packet
+Writing objects: 100% (3185/3185), 12.42 GiB | 13.36 MiB/s, done.
+Total 3185 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+fatal: the remote end hung up unexpectedly
+Everything up-to-date
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git remote set-url origin git@github.com:Arjun9253/camera-pics-from-oppo-reno-6.git
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git push -u origin main
+The authenticity of host 'github.com (20.207.73.82)' can't be established.
+ED25519 key fingerprint is: SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])?
+Host key verification failed.
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>yes
+'yes' is not recognized as an internal or external command,
+operable program or batch file.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git remote set-url origin git@github.com:Arjun9253/camera-pics-from-oppo-reno-6.git
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git push -u origin main
+The authenticity of host 'github.com (20.207.73.82)' can't be established.
+ED25519 key fingerprint is: SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added 'github.com' (ED25519) to the list of known hosts.
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>ls -al ~/.ssh
+'ls' is not recognized as an internal or external command,
+operable program or batch file.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>ssh-keygen -t ed25519 -C "arjunpn253@gmail.com"
+Generating public/private ed25519 key pair.
+Enter file in which to save the key (C:\Users\91912/.ssh/id_ed25519): xyz
+Enter passphrase (empty for no passphrase):
+Enter same passphrase again:
+Your identification has been saved in xyz
+Your public key has been saved in xyz.pub
+The key fingerprint is:
+SHA256:f39iNUJexpzQv+ahWjeduob3XFYY2bRNNvusRFtULb8 arjunpn253@gmail.com
+The key's randomart image is:
++--[ED25519 256]--+
+|              ..O|
+|             ..O*|
+|              B=*|
+|             o %+|
+|        S   o * *|
+|         .   + E=|
+|          . o.*=*|
+|           o.=*o+|
+|           .+++= |
++----[SHA256]-----+
+
+D:\OPPO RENO 6 5G\DCIM\Camera>cat ~/.ssh/id_ed25519.pub
+'cat' is not recognized as an internal or external command,
+operable program or batch file.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git remote add origin https://github.com/Arjun9253/camera-pics-from-oppo-reno-6.git
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git branch -M main
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git push -u origin main
+Enumerating objects: 3185, done.
+Counting objects: 100% (3185/3185), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3185/3185), done.
+error: RPC failed; HTTP 500 curl 22 The requested URL returned error: 500
+send-pack: unexpected disconnect while reading sideband packet
+Writing objects: 100% (3185/3185), 12.42 GiB | 13.36 MiB/s, done.
+Total 3185 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+fatal: the remote end hung up unexpectedly
+Everything up-to-date
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git remote set-url origin git@github.com:Arjun9253/camera-pics-from-oppo-reno-6.git
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git push -u origin main
+The authenticity of host 'github.com (20.207.73.82)' can't be established.
+ED25519 key fingerprint is: SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])?
+Host key verification failed.
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>yes
+'yes' is not recognized as an internal or external command,
+operable program or batch file.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git remote set-url origin git@github.com:Arjun9253/camera-pics-from-oppo-reno-6.git
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git push -u origin main
+The authenticity of host 'github.com (20.207.73.82)' can't be established.
+ED25519 key fingerprint is: SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added 'github.com' (ED25519) to the list of known hosts.
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>ls -al ~/.ssh
+'ls' is not recognized as an internal or external command,
+operable program or batch file.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>ssh-keygen -t ed25519 -C "arjunpn253@gmail.com"
+Generating public/private ed25519 key pair.
+Enter file in which to save the key (C:\Users\91912/.ssh/id_ed25519): xyz
+Enter passphrase (empty for no passphrase):
+Enter same passphrase again:
+Your identification has been saved in xyz
+Your public key has been saved in xyz.pub
+The key fingerprint is:
+SHA256:f39iNUJexpzQv+ahWjeduob3XFYY2bRNNvusRFtULb8 arjunpn253@gmail.com
+The key's randomart image is:
++--[ED25519 256]--+
+|              ..O|
+|             ..O*|
+|              B=*|
+|             o %+|
+|        S   o * *|
+|         .   + E=|
+|          . o.*=*|
+|           o.=*o+|
+|           .+++= |
++----[SHA256]-----+
+
+D:\OPPO RENO 6 5G\DCIM\Camera>cat ~/.ssh/id_ed25519.pub
+'cat' is not recognized as an internal or external command,
+operable program or batch file.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git status
+On branch main
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        xyz
+        xyz.pub
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git push -u origin main
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>yes
+'yes' is not recognized as an internal or external command,
+operable program or batch file.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git push -u origin main
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git branch -M origin main
+fatal: no branch named 'origin'
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git push -u origin main
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git status
+On branch main
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        deleted:    IMG20230317130305.jpg
+        deleted:    IMG20230317130612.jpg
+        deleted:    IMG20230317130639.jpg
+        deleted:    IMG20230523071359.jpg
+        deleted:    IMG20230604133917.jpg
+        deleted:    IMG20230810095558.jpg
+        modified:   IMG20231021172835.jpg
+        deleted:    IMG20231203195951.jpg
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        xyz
+        xyz.pub
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git add --all
+warning: in the working copy of 'xyz', LF will be replaced by CRLF the next time Git touches it
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git statuss
+git: 'statuss' is not a git command. See 'git --help'.
+
+The most similar command is
+        status
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git status
+On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        deleted:    IMG20230317130305.jpg
+        deleted:    IMG20230317130612.jpg
+        deleted:    IMG20230317130639.jpg
+        deleted:    IMG20230523071359.jpg
+        deleted:    IMG20230604133917.jpg
+        deleted:    IMG20230810095558.jpg
+        modified:   IMG20231021172835.jpg
+        deleted:    IMG20231203195951.jpg
+        new file:   xyz
+        new file:   xyz.pub
+
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git commit -m "camera pics"
+[main d00ecb2] camera pics
+ 10 files changed, 9 insertions(+)
+ delete mode 100644 IMG20230317130305.jpg
+ delete mode 100644 IMG20230317130612.jpg
+ delete mode 100644 IMG20230317130639.jpg
+ delete mode 100644 IMG20230523071359.jpg
+ delete mode 100644 IMG20230604133917.jpg
+ delete mode 100644 IMG20230810095558.jpg
+ delete mode 100644 IMG20231203195951.jpg
+ create mode 100644 xyz
+ create mode 100644 xyz.pub
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git branch -M origin main
+fatal: no branch named 'origin'
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git push -u origin main
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git status
+On branch main
+nothing to commit, working tree clean
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git remote add origin https://github.com/Arjun9253/camera-pics-from-oppo-reno-6.git
+error: remote origin already exists.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git branch -m origin main
+fatal: no branch named 'origin'
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git remote add origin https://github.com/Arjun9253/camera-pics-from-oppo-reno-6.git
+error: remote origin already exists.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git branch -M main
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git push -u origin main
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git remote add origin https://github.com/Arjun9253/camera-pics-from-oppo-reno-6.git
+error: remote origin already exists.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git branch -M main
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git push -u origin main
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git add --all
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git status
+On branch main
+nothing to commit, working tree clean
+
+D:\OPPO RENO 6 5G\DCIM\Camera>
+D:\OPPO RENO 6 5G\DCIM\Camera>git remote add origin https://github.com/Arjun9253/camera-pics-from-oppo-reno-6.git
+error: remote origin already exists.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git branch -M main
+
+D:\OPPO RENO 6 5G\DCIM\Camera>git push -u origin main
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+D:\OPPO RENO 6 5G\DCIM\Camera>
